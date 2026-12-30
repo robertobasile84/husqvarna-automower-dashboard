@@ -4,7 +4,7 @@
 #
 # Consumers run this image directly: no grafana/ folder to mount, and dashboard
 # updates arrive as a new image tag — just like every other service image.
-FROM grafana/grafana:11.4.0
+FROM grafana/grafana:11.6.16
 
 # Provisioning (InfluxDB datasource + dashboard provider) and the dashboard
 # sources. The entrypoint renders the sources into /var/lib/grafana/dashboards-live.
